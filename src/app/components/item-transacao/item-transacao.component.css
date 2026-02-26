@@ -1,0 +1,59 @@
+.container {
+  display: grid;
+  grid-template-columns: 2% auto 40%;
+  background-color: var(--cor-fundo);
+  padding: 6px 4px;
+  font-weight: bold;
+}
+
+.item1 {
+    grid-row-start: 1;
+    grid-row-end: 4;
+    background-color: var(--cor-credito);
+    border-radius: 4px 0 0 4px;
+}
+
+.item2 {
+    grid-row-start: 1;
+    grid-row-end: 3;
+    font-size: 0.6rem;
+    color: rgb(153, 153, 153);
+    padding: 8px 6px 0px 6px;
+    background-color: var(--cor-secundaria);
+}
+
+.item3 {
+    font-size: 0.8rem;
+    text-align: left;
+    color: var(--cor-primaria);
+
+    padding: 0px 6px 8px 6px;
+    background-color: var(--cor-secundaria);
+}
+
+.item4 {
+    grid-row-start: 1;
+    grid-row-end: 4;
+    font-size: 0.9rem;
+    text-align: right;
+    padding: 12px  6px 0px 0px;
+    border-radius: 0 4px 4px 0;
+    background-color: var(--cor-secundaria);
+}
+
+.cor-credito{
+    color: var(--cor-credito);
+}
+
+.cor-debito{
+    color: var(--cor-debito);
+}
+
+.fundo-credito{
+    background-color: var(--cor-credito);
+}
+
+.fundo-debito{
+    background-color: var(--cor-debito);
+}
+

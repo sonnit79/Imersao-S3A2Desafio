@@ -1,0 +1,33 @@
+<div class="container">
+    <header>
+        <h1>CityBank Digital</h1>
+        <span>Saldo Atual</span>
+        <h2>{{saldoAtual() | currency:'BRL'}}</h2>
+    </header>
+ 
+    <section>
+         <div class="filtro">
+            <input type="radio" id="t" name="input-tipo" value="Tudo" [(ngModel)]="filtroTipo" (change)="filtrar()" />
+            <label for="t">Tudo</label><br>
+            <input type="radio" id="d" name="input-tipo" value="Débito" [(ngModel)]="filtroTipo" (change)="filtrar()" />
+            <label for="d">Débito</label><br>
+            <input type="radio" id="c" name="input-tipo" value="Crédito" [(ngModel)]="filtroTipo" (change)="filtrar()" />
+            <label for="c">Crédito</label><br>
+         </div>
+    </section>
+ 
+    @if(carregando()){
+        <div class="transacoes"><p>Conectando ao servidor...</p></div>
+    }@else{
+        <div class="transacoes">
+            @for (t of transacoesFiltradas(); track t.id){
+                <app-item-transacao [transacao]="t"></app-item-transacao>
+            }@empty{
+                <p>Nenhum lançamento encontrado</p>
+            }
+        </div>
+        <div class="total">
+            <span>{{soma() | currency:'BRL'}}</span>
+        </div>
+    }
+</div>

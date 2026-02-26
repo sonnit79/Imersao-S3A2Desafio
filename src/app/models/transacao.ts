@@ -1,6 +1,7 @@
 export interface Transacao{
-    id:Number;
+    id:number;
     tipo:string;
+    origem:string;
     data: string;
     valor:number; 
 }

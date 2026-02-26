@@ -1,12 +1,12 @@
 [
-    {"id":1,"tipo":"Crédito","data":"01/01/2026","valor":5000},
-    {"id":1,"tipo":"Crédito","data":"02/01/2026","valor":400},
-    {"id":1,"tipo":"Débito","data":"15/01/2026","valor":1000},
-    {"id":1,"tipo":"Débito","data":"31/01/2026","valor":200},
-    {"id":1,"tipo":"Crédito","data":"01/02/2026","valor":4500},
-    {"id":1,"tipo":"Débito","data":"10/02/2026","valor":30},
-    {"id":1,"tipo":"Débito","data":"17/02/2026","valor":300},
-    {"id":1,"tipo":"Débito","data":"18/02/2026","valor":160},
-    {"id":1,"tipo":"Débito","data":"20/02/2026","valor":700},
-    {"id":1,"tipo":"Débito","data":"25/02/2026","valor":520}
+    {"id":1,"tipo":"Crédito", "origem": "Salário", "data":"01 JAN","valor":5000},
+    {"id":1,"tipo":"Crédito", "origem": "Restaurante", "data":"02 JAN","valor":400},
+    {"id":1,"tipo":"Débito", "origem": "Prestação", "data":"15 JAN","valor":1000},
+    {"id":1,"tipo":"Débito", "origem": "Supermercado", "data":"31 JAN","valor":200},
+    {"id":1,"tipo":"Crédito", "origem": "Salário", "data":"01 FEV","valor":4500.80},
+    {"id":1,"tipo":"Débito", "origem": "Farmácia", "data":"10 FEV","valor":30},
+    {"id":1,"tipo":"Débito", "origem": "Combustível", "data":"17 FEV","valor":300},
+    {"id":1,"tipo":"Débito", "origem": "Ingresso", "data":"18 FEV","valor":160.70},
+    {"id":1,"tipo":"Débito", "origem": "Prestação", "data":"20 FEV","valor":700},
+    {"id":1,"tipo":"Débito", "origem": "Roupas", "data":"25 FEV","valor":520}
 ]

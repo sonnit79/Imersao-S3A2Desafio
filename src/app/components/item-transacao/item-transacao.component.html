@@ -1,1 +1,16 @@
-<p>item-transacao works!</p>
+<article>
+    <div class="container">
+        <div [ngClass]="transacao().tipo === 'Crédito' ? 'item1 fundo-credito' : 'item1 fundo-debito'"></div>
+        <div class="item2">{{ transacao().data }}</div>
+        <div class="item3">{{ transacao().origem }}</div>
+        <div [ngClass]="transacao().tipo === 'Crédito' ? 'item4 cor-credito' : 'item4 cor-debito'">
+            @if (transacao().tipo === 'Crédito'){
+                + 
+            }@else{
+                - 
+            }
+            {{ transacao().valor | currency:'BRL' }}
+        </div>
+    </div>
+    
+</article>
